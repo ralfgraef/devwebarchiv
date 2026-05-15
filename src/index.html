@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webarchiv - Startseite</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="index-page">
+    <main class="shell">
+        <header class="topbar">
+            <div class="brand">
+                <img class="brand-logo" src="assets/logo-fes.svg" alt="FES Logo" width="60" height="60">
+                <div class="brand-text">
+                    <strong>Webarchiv</strong>
+                    <span>Zentraler Zugang zu allen Bereichen</span>
+                </div>
+            </div>
+        </header>
+
+        <header class="site-head" aria-label="Kopfbereich">
+            <nav class="section-nav" aria-label="Hauptbereiche">
+                <a class="is-active" href="index.html" aria-current="page">Start</a>
+                <a href="katalog.html">Katalog</a>
+                <a href="suche.html">Suche</a>
+                <a href="pressearchiv.html">Pressearchiv</a>
+                <a href="social-media.html">Social Media</a>
+            </nav>
+        </header>
+
+        <section class="hero" aria-label="Einleitung">
+            <h1>Willkommen im Webarchiv</h1>
+            <p>Wählen Sie einen Bereich aus, um Bestände zu durchsuchen, Presseinhalte zu finden oder Social-Media-Dokumentationen einzusehen.</p>
+        </section>
+
+        <section class="baumnavigation" aria-label="Baumnavigation">
+            <h2>Baumnavigation</h2>
+            <nav aria-label="Navigationsbaum Webarchiv">
+                <ul class="tree-root">
+                    <li class="tree-root-item">
+                        <div class="tree-root-head">
+                            <button class="tree-toggle" type="button" aria-controls="tree-children-webarchiv" aria-expanded="true" aria-label="Baumstruktur einklappen">&minus;</button>
+                            <a class="tree-node tree-node-plain" href="index.html" aria-current="page">Webarchiv</a>
+                        </div>
+                        <ul class="tree-children" id="tree-children-webarchiv">
+                            <li class="tree-node-branch is-collapsed">
+                                <div class="tree-branch-head">
+                                    <button class="tree-toggle tree-toggle-branch" type="button" aria-controls="tree-children-katalog" aria-expanded="false" aria-label="Katalog-Unterseiten aufklappen">+</button>
+                                    <a class="tree-node tree-node-plain" href="katalog.html">Katalog</a>
+                                </div>
+                                <ul class="tree-subchildren" id="tree-children-katalog">
+                                    <li><a class="tree-subnode" href="katalog.html#spd">SPD</a></li>
+                                    <li><a class="tree-subnode" href="katalog.html#gewerkschaften">Gewerkschaften</a></li>
+                                    <li><a class="tree-subnode" href="katalog.html#sonstige">Sonstige</a></li>
+                                </ul>
+                            </li>
+                            <li><a class="tree-node tree-node-plain" href="pressearchiv.html">Pressearchiv</a></li>
+                            <li><a class="tree-node tree-node-plain" href="social-media.html">Social Media</a></li>
+                            <li><a class="tree-node tree-node-plain" href="suche.html">Suche</a></li>
+                            <li><a class="tree-node tree-node-plain" href="suche.html">Whatever1</a></li>
+                            <li><a class="tree-node tree-node-plain" href="suche.html">Whatever2</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </section>
+
+        <section class="tiles" aria-label="Navigation">
+            <a class="tile" href="katalog.html" aria-label="Zum Katalog wechseln">
+                <div class="tile-header">
+                    <div class="icon" aria-hidden="true">K</div>
+                    <span class="arrow" aria-hidden="true">&rarr;</span>
+                </div>
+                <h2>Katalog</h2>
+                <p>Durchsuchen Sie Ober-Arschloch strukturierte Sammlungen und Metadaten nach Themen, Epochen und Quellen.</p>
+            </a>
+
+            <a class="tile" href="suche.html" aria-label="Zur Suche wechseln">
+                <div class="tile-header">
+                    <div class="icon" aria-hidden="true">S</div>
+                    <span class="arrow" aria-hidden="true">&rarr;</span>
+                </div>
+                <h2>Suche</h2>
+                <p>Starten Sie eine direkte Volltextsuche und filtern Sie Ergebnisse schnell nach Relevanz.</p>
+            </a>
+
+            <a class="tile" href="pressearchiv.html" aria-label="Zum Pressearchiv wechseln">
+                <div class="tile-header">
+                    <div class="icon" aria-hidden="true">P</div>
+                    <span class="arrow" aria-hidden="true">&rarr;</span>
+                </div>
+                <h2>Pressearchiv</h2>
+                <p>Greifen Sie auf Artikel, Clippings und mediale Berichterstattung aus dem Archivbestand zu.</p>
+            </a>
+
+            <a class="tile" href="social-media.html" aria-label="Zum Social-Media-Bereich wechseln">
+                <div class="tile-header">
+                    <div class="icon" aria-hidden="true">M</div>
+                    <span class="arrow" aria-hidden="true">&rarr;</span>
+                </div>
+                <h2>Social Media</h2>
+                <p>Entdecken Sie gesicherte Beiträge, Kanäle und zeitliche Verläufe digitaler Kommunikation.</p>
+            </a>
+        </section>
+
+        <footer class="site-footer" aria-label="Seitenfuss">
+            <div class="footer-links">
+                <a href="https://www.fes.de/impressum" target="_blank" rel="noopener noreferrer">Impressum</a>
+                <a href="https://www.fes.de" target="_blank" rel="noopener noreferrer">www.fes.de</a>
+            </div>
+            <span>&copy; <span class="current-year"></span></span>
+        </footer>
+    </main>
+
+    <script>
+        document.querySelectorAll('.current-year').forEach((yearElement) => {
+            yearElement.textContent = new Date().getFullYear();
+        });
+
+        const treeRootItem = document.querySelector('.tree-root-item');
+        const treeToggle = document.querySelector('.tree-toggle');
+        const treeChildren = document.getElementById('tree-children-webarchiv');
+
+        if (treeRootItem && treeToggle && treeChildren) {
+            const updateTreeToggle = () => {
+                const isCollapsed = treeRootItem.classList.contains('is-collapsed');
+                treeToggle.setAttribute('aria-expanded', String(!isCollapsed));
+                treeToggle.setAttribute('aria-label', isCollapsed ? 'Baumstruktur aufklappen' : 'Baumstruktur einklappen');
+                treeToggle.textContent = isCollapsed ? '+' : '\u2212';
+            };
+
+            treeToggle.addEventListener('click', () => {
+                treeRootItem.classList.toggle('is-collapsed');
+                updateTreeToggle();
+            });
+
+            updateTreeToggle();
+        }
+
+        const katalogBranch = document.querySelector('.tree-node-branch');
+        const katalogToggle = document.querySelector('.tree-toggle-branch');
+        const katalogChildren = document.getElementById('tree-children-katalog');
+
+        if (katalogBranch && katalogToggle && katalogChildren) {
+            const updateKatalogToggle = () => {
+                const isCollapsed = katalogBranch.classList.contains('is-collapsed');
+                katalogToggle.setAttribute('aria-expanded', String(!isCollapsed));
+                katalogToggle.setAttribute('aria-label', isCollapsed ? 'Katalog-Unterseiten aufklappen' : 'Katalog-Unterseiten einklappen');
+                katalogToggle.textContent = isCollapsed ? '+' : '\u2212';
+            };
+
+            katalogToggle.addEventListener('click', () => {
+                katalogBranch.classList.toggle('is-collapsed');
+                updateKatalogToggle();
+            });
+
+            updateKatalogToggle();
+        }
+
+    </script>
+</body>
+</html>

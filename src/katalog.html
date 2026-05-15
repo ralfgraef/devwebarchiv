@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webarchiv - Katalog</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="subpage katalog-page">
+    <main class="shell">
+        <header class="topbar">
+            <div class="brand">
+                <img class="brand-logo" src="assets/logo-fes.svg" alt="FES Logo" width="60" height="60">
+                <div class="brand-text">
+                    <strong>Webarchiv</strong>
+                    <span>Zentraler Zugang zu allen Bereichen</span>
+                </div>
+            </div>
+        </header>
+
+        <header class="site-head" aria-label="Kopfbereich">
+            <nav class="section-nav" aria-label="Hauptbereiche">
+                <a href="index.html">Start</a>
+                <a class="is-active" href="katalog.html" aria-current="page">Katalog</a>
+                <a href="suche.html">Suche</a>
+                <a href="pressearchiv.html">Pressearchiv</a>
+                <a href="social-media.html">Social Media</a>
+            </nav>
+        </header>
+
+        <h1>Katalog</h1>
+        <p>Dies ist die Platzhalterseite fuer den Katalog des Webarchivs.</p>
+        <a class="back-link" href="index.html">Zurueck zur Startseite</a>
+
+        <footer class="site-footer" aria-label="Seitenfuss">
+            <div class="footer-links">
+                <a href="https://www.fes.de/impressum" target="_blank" rel="noopener noreferrer">Impressum</a>
+                <a href="https://www.fes.de" target="_blank" rel="noopener noreferrer">www.fes.de</a>
+            </div>
+            <span>&copy; <span class="current-year"></span></span>
+        </footer>
+    </main>
+
+    <script>
+        document.querySelectorAll('.current-year').forEach((yearElement) => {
+            yearElement.textContent = new Date().getFullYear();
+        });
+    </script>
+</body>
+</html>
