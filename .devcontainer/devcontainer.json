@@ -4,9 +4,11 @@
     "dockerfile": "../Dockerfile",
     "context": ".."
   },
+
   "mounts": [
     "source=${localWorkspaceFolder}/src,target=/usr/share/nginx/html,type=bind"
   ],
+
   "overrideCommand": false,
   "forwardPorts": [8080],
   "portsAttributes": {
@@ -14,6 +16,6 @@
       "label": "nginx",
       "onAutoForward": "openBrowserOnce"
     }
-  },
+  }
 }
   
