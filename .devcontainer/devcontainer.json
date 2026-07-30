@@ -5,8 +5,7 @@
     "context": ".."
   },
   "mounts": [
-    "source=${localWorkspaceFolder}/src,target=/usr/share/nginx/html,type=bind",
-    "source=${localEnv:HOME}/.gitconfig,target=/home/vscode/.gitconfig,type=bind,consistency=cached"
+    "source=${localWorkspaceFolder}/src,target=/usr/share/nginx/html,type=bind"
   ],
   "overrideCommand": false,
   "forwardPorts": [8080],
@@ -16,6 +15,5 @@
       "onAutoForward": "openBrowserOnce"
     }
   },
-  "features": {
-  "ghcr.io/devcontainers/features/git:1": {}
-  }
+}
+  
